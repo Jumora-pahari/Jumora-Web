@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "JUMORA",
+    "slug": "jumora",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    }
+  }
+}
